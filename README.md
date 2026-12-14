@@ -57,8 +57,13 @@ the diffs and your prompts on the Claude row, but never your local folder path. 
 Point Claude Code at the cloned folder:
 
 ```
-git clone https://github.com/ruralinnovation/atlas ~/atlas
-/plugin marketplace add ~/atlas
+git clone https://github.com/ruralinnovation/atlas atlas
+claude
+```
+
+... then in `claude` code:
+```
+/plugin marketplace add atlas
 /plugin install atlas@atlas
 ```
 
