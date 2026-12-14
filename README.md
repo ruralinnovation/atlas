@@ -63,7 +63,7 @@ claude
 
 ... then in `claude` code:
 ```
-/plugin marketplace add atlas
+/plugin marketplace add ./atlas
 /plugin install atlas@atlas
 ```
 
