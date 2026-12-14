@@ -52,6 +52,18 @@ the diffs and your prompts on the Claude row, but never your local folder path. 
 
 ## Install
 
+### From a local clone
+
+Point Claude Code at the cloned folder:
+
+```
+git clone https://github.com/ruralinnovation/atlas ~/atlas
+/plugin marketplace add ~/atlas
+/plugin install atlas@atlas
+```
+
+### From the marketplace
+
 ```
 /plugin marketplace add papapitufo/atlas
 /plugin install atlas@atlas
@@ -64,14 +76,6 @@ session starts. From then on, each turn that changes code in a repo with an atla
 recorded, and the local `atlas.html` rebuilds itself. Repos without an atlas are ignored, and so is a cloned repo
 that ships its own `.atlas/model.json`, until you run `/atlas` in it yourself. To update the published copy, run
 `/atlas` again.
-
-**From a local clone.** Point Claude Code at the folder instead:
-
-```
-git clone https://github.com/papapitufo/atlas ~/atlas
-/plugin marketplace add ~/atlas
-/plugin install atlas@atlas
-```
 
 **Skill only, without the plugin.** You can link `skills/atlas` into `~/.claude/skills/atlas` instead. You get
 `/atlas` but no hooks, so add them yourself with `/hooks`, or in `~/.claude/settings.json`:
